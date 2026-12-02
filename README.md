@@ -27,4 +27,4 @@
   <img src="https://raw.githubusercontent.com/ChoqySirait/ChoqySirait/output/pacman-contribution-graph.svg" alt="Pac-Man Contribution Animation" width="100%" />
 </div>
 
-## Never Give Up
+## Dicipline And Never Give Up
